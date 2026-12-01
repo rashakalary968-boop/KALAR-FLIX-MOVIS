@@ -1,0 +1,6 @@
+{
+  "name": "KALAR FLIX MOVIS",
+  "description": "پلاتفۆڕمی سینەمایی کوردی بۆ بینینی فیلم، زنجیرە، ئەنیمی و دۆکیۆمێنتاری بە کوالێتی بەرز و پەیوەست بە Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
